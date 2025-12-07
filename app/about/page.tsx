@@ -4,10 +4,10 @@ import { Wind, Users, Target, Zap } from "lucide-react"
 
 export default function AboutPage() {
   const contributors = [
-    { name: "Rajesh Kumar", role: "Project Lead & IoT Engineer", avatar: "RK" },
-    { name: "Priya Sharma", role: "Full Stack Developer", avatar: "PS" },
-    { name: "Amit Patel", role: "Data Scientist", avatar: "AP" },
-    { name: "Sneha Reddy", role: "UI/UX Designer", avatar: "SR" },
+    { name: "Dipesh Kumar", role: "Project Lead & IoT Engineer", avatar: "DK" },
+    { name: "Arjun Lakshatwad", role: "UI/UX Designer", avatar: "AL" },
+    { name: "Anshu Singh", role: "Data Scientist", avatar: "AS" },
+    { name: "Harshita Mundra", role: "Full Stack Developer", avatar: "HM" },
   ]
 
   const features = [
